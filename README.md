@@ -36,7 +36,7 @@
    或執行 `flutter build apk --release`，APK 會在 `build/app/outputs/flutter-apk/app-release.apk`
 
 ### 方法三：用 GitHub 自動編譯
-把這個資料夾推到 GitHub，`.github/workflows/build-apk.yml` 會自動編譯，完成後在 Actions 頁面下載 `bluetooth-radar-apk`。
+把這個資料夾推到 GitHub，`.github/workflows/build-apk.yml` 會自動編譯，完成後到倉庫的 Releases 頁面下載最新的 `app-release.apk`（手機瀏覽器登入 GitHub 也能直接下載安裝）。
 
 ## 限制
 
